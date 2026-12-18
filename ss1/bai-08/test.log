@@ -1,0 +1,5 @@
+Long ticket: { teams: [ 'KHO' ], status: undefined, review: false } Multi issue: {
+  teams: [ 'KHO', 'THANH_TOAN', 'CSKH' ],
+  status: undefined,
+  review: true
+} Lookup: { teams: [ 'GIAO_HANG' ], status: 'DANG_GIAO', review: false }

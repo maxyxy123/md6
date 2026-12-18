@@ -1,0 +1,1 @@
+{"name":"shopfast-agent","private":true,"type":"module","scripts":{"bai5":"tsx bai-05/agent.ts","bai6":"tsx bai-06/index.ts","bai7":"tsx bai-07/index.ts","bai8":"tsx bai-08/index.ts","bai9":"tsx bai-09/index.ts"},"devDependencies":{"tsx":"^4.19.0","typescript":"^5.7.0","@types/node":"^22.0.0"}}

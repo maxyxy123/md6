@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {agent,ops} from './agent.ts';
+for(const q of ['Tổng quan bất thường','Danh sách đơn lỗi và tồn kho','Xử lý I1','','xyz'])console.log(q,JSON.stringify(await agent(q,'manager')));assert.equal(ops.summary().open,1);const p=ops.propose('I1','manager');assert.ok(p.token);assert.match(ops.confirm(p.token,'other',true),/không hợp lệ/);console.log('Human confirmation:',ops.confirm(p.token,'manager',true));assert.equal(ops.summary().open,0);assert.match(ops.confirm(p.token,'manager',true),/không hợp lệ/);

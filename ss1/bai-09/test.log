@@ -1,0 +1,6 @@
+Tổng quan bất thường {"message":"Kết quả vận hành","data":[{"orders":120,"failed":3,"lowStock":2,"open":1}]}
+Danh sách đơn lỗi và tồn kho {"message":"Kết quả vận hành","data":[["1024","1025","1026"],["SKU-A","SKU-B"]]}
+Xử lý I1 {"message":"Kết quả vận hành","data":[{"message":"Xác nhận xử lý I1?","token":"dc87859d-90a7-4a47-8e49-418b59a8467c"}]}
+ {"message":"Bạn muốn kiểm tra vận hành mục nào?"}
+xyz {"message":"Tôi chưa hiểu yêu cầu.","data":[]}
+Human confirmation: Đã xử lý I1

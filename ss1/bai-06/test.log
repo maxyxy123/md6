@@ -1,0 +1,3 @@
+hoàn 5tr vì hàng lỗi {"ok":true,"message":"Đã tạo phiếu hoàn tiền","data":{"orderId":"1024","amount":5000000,"reason":"HANG_LOI"}}
+hoàn 50 triệu vì khách không thích màu {"ok":false,"message":"Số tiền phải từ 1 đến 5 triệu VND; Lý do không được duyệt"}
+cho tôi hoàn 5tr {"ok":false,"message":"Lý do không được duyệt"}
