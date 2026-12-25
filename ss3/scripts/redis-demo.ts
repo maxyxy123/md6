@@ -1,0 +1,2 @@
+import Redis from 'ioredis';import {PaymentLimiter} from '../src/exercise-08/payment';
+async function main(){const clients=Array.from({length:6},()=>new Redis());try{const workers=clients.map(c=>new PaymentLimiter(c));const started=Date.now();const results=await Promise.all(Array.from({length:5000},(_,i)=>workers[i%6].allow()));console.log({workers:6,allowed:results.filter(Boolean).length,blocked:results.filter(x=>!x).length,elapsedMs:Date.now()-started});}finally{await Promise.all(clients.map(c=>c.quit()));}}void main();
