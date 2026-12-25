@@ -1,0 +1,24 @@
+{
+  "name": "shopfast-rate-limiting",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tsc --outDir dist && node dist/src/main.js",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.0",
+    "@nestjs/throttler": "^6.4.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "ioredis": "^5.4.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
