@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> shopfast-cache-lab@1.0.0 test
+> node --test tests/lab.test.ts
+
+✔ B5: reproduce 3 defects before repair (6.065525ms)
+✔ B5: separate identity, immediate price, TTL, offline and recovery (3.777759ms)
+✔ B6: 200 concurrent misses rebuild once; DB failure releases lock; bounded wait (87.356622ms)
+✔ B7: canonical, price crosses filter, page4 bypass, invalid filters and fixed slots (227.887658ms)
+✔ B8: 400 orders, no oversell, persistent restart and idempotent cancel (140.31529ms)
+✔ B9: category/cart isolation and four reads survive Redis failure (6.496459ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 829.357431

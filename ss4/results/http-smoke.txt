@@ -1,0 +1,5 @@
+/products/A 200 {"id":"A","name":"Phone A","category":"phone","brand":"acme","price":100000,"stock":300,"version":1}
+/products/B 200 {"id":"B","name":"Phone B","category":"phone","brand":"nova","price":200000,"stock":50,"version":1}
+/catalog 200 {"items":[{"id":"A","name":"Phone A","category":"phone","brand":"acme","price":100000,"stock":300,"version":1},{"id":"B","name":"Phone B","category":"phone","brand":"nova","price":200000,"stock":50,"version":1},{"id":"C","name":"Laptop C","category":"laptop","brand":"acme","price":900000,"stock":80,"version":1}],"total":3,"page":1,"pageSize":20}
+/categories 200 [{"category":"laptop"},{"category":"phone"}]
+/metrics 200 {"product":{"hit":0,"miss":2,"error":0,"bypass":0,"hitRate":0},"catalog":{"hit":0,"miss":1,"error":0,"bypass":0,"hitRate":0},"category":{"hit":0,"miss":1,"error":0,"bypass":0,"hitRate":0},"cart":{"hit":0,"miss":0,"error":0,"bypass":0,"hitRate":0}}

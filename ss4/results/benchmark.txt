@@ -1,0 +1,13 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> shopfast-cache-lab@1.0.0 bench
+> node tests/benchmark.ts
+
+B6 before: {"requests":200,"dbQueries":200,"wallMs":40.82}
+B6 after: {"requests":200,"dbQueries":1,"wallMs":69.71}
+B8 burst: {"requests":400,"accepted":300,"rejected":100,"stock":0,"stockRowWrites":2,"wallMs":48.17}
+B9 synthetic DB latency, 30 sequential reads/type; in-memory Redis substitute
+{"kind":"product","requests":30,"beforeAvgMs":25.253,"afterAvgMs":0.892,"warmHitAvgMs":0.014,"dbBefore":30,"dbAfter":1,"hit":29,"miss":1,"error":0,"bypass":0,"hitRate":96.67}
+{"kind":"catalog","requests":30,"beforeAvgMs":80.592,"afterAvgMs":2.697,"warmHitAvgMs":0.008,"dbBefore":30,"dbAfter":1,"hit":29,"miss":1,"error":0,"bypass":0,"hitRate":96.67}
+{"kind":"category","requests":30,"beforeAvgMs":20.215,"afterAvgMs":0.711,"warmHitAvgMs":0.027,"dbBefore":30,"dbAfter":1,"hit":29,"miss":1,"error":0,"bypass":0,"hitRate":96.67}
+{"kind":"cart","requests":30,"beforeAvgMs":15.207,"afterAvgMs":0.527,"warmHitAvgMs":0.009,"dbBefore":30,"dbAfter":1,"hit":29,"miss":1,"error":0,"bypass":0,"hitRate":96.67}
